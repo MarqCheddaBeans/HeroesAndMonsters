@@ -30,6 +30,8 @@ public class Villain extends SuperPerson{
             System.out.println(this.getName() + " tries something truly sinister. The hero sidesteps politely");
         } else{
             System.out.println(this.getName() + " uppercuts " + opponent.getName() + " into a brief existential crisis --" + totalDamage + " damage--");
+
+            opponent.takeDamage(totalDamage);
         }
 
     }
