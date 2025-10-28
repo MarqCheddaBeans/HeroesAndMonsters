@@ -4,19 +4,12 @@ public class CityZ {
 
     public static void main(String[] args) {
 
-        SuperPerson hero = new SuperPerson("MarqCheddaBeans", 100);
+        SuperHero hero = new SuperHero("MarqCheddaBeans", 100,25);
 
-        SuperPerson villian = new SuperPerson("Broly",250);
+        SuperHero otherHero = new SuperHero("Broly",250,20);
 
-        hero.fight(villian);
+        hero.fight(otherHero);
 
-        hero.getStatus();
-
-        //hero.takeDamage(1);
-
-        hero.takeDamage(150);
-
-        hero.getStatus();
 
 
     }

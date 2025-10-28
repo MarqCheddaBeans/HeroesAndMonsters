@@ -26,9 +26,9 @@ public class SuperHero extends SuperPerson {
 
         //determine if we missed or hit based on the baseDamage, 0 based damage = we missed
         if (baseDamage == 0) {
-            System.out.println(this.getName() + " Swings heroically and misses because that happens sometimes");
+            System.out.println(this.getName() + "Strikes with the confidence of a legend... and the accuracy of a potato.");
         } else {
-            System.out.println(this.getName() + " lands a super punch on " + opponent.getName() + " and caused " + totalDamage + " damage!");
+            System.out.println(this.getName() + " Roundhouse kicked " + opponent.getName() + "'s neck as they regret choosing this career of villainy --" + totalDamage + " damage--");
 
             //actually cause the damage to the opponent
             opponent.takeDamage(totalDamage);

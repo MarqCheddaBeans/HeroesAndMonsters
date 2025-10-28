@@ -24,12 +24,10 @@ public class SuperPerson {
         //Take damage to health
         this.health-= amountOfDamage;
 
-        System.out.println("Woa! what the hell was that?? --" +  amountOfDamage + " damage received --");
-
         //prevent negative health
-        if(!isAlive()){
+        if(this.health < 0){
             this.health = 0;
-            System.out.println(this.name + " got bodied ngl");
+            System.out.println(this.name + " got sent to the gulag\n");
         }
 
     }
